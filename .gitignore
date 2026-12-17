@@ -1,0 +1,10 @@
+node_modules/
+# kept on the owner's computer only
+data/
+backup-*/
+theme-backup-*/
+# generated or temporary
+*.map
+.taste-skill/
+127.0.0.1_*.json
+.env*
