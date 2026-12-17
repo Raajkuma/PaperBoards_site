@@ -12,6 +12,28 @@ Website for Sri Saravanaa Paper Boards (ஸ்ரீ சரவணா பேப�
 
 It works on phones and desktops. Visitors who prefer reduced motion, or whose browser has no WebGL, see a still picture in place of the 3D.
 
+## Tech stack
+
+Plain HTML, CSS and JavaScript, with no framework, backend or database.
+
+| In the browser | Used for |
+|---|---|
+| HTML, CSS, JavaScript | Page, design, filters, cost calculator, enquiry message |
+| [Three.js](https://threejs.org) (WebGL) | The 3D machine, reel and shirt board |
+| [GSAP](https://gsap.com) | Animation timing and pointer movement |
+| [Lenis](https://lenis.darkroom.engineering) | Smooth scrolling |
+| Archivo font, WebP, SVG | Text, photos and the Tamil name |
+
+| Build tool | Used for |
+|---|---|
+| Node.js, npm | Running the scripts |
+| esbuild | Bundling and minifying the JavaScript |
+| sharp | Converting photos to WebP |
+| harfbuzzjs, wawoff2 | Drawing the Tamil name as vector shapes |
+| puppeteer-core | Making the still picture shown before the 3D loads |
+
+Hosted on GitHub Pages.
+
 ## Live site
 
 https://raajkuma.github.io/PaperBoards_site/
