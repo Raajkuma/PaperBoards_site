@@ -12,7 +12,20 @@ Website for Sri Saravanaa Paper Boards (ஸ்ரீ சரவணா பேப�
 
 It works on phones and desktops. Visitors who prefer reduced motion, or whose browser has no WebGL, see a still picture in place of the 3D.
 
-## Put it online
+## Live site
+
+https://raajkuma.github.io/PaperBoards_site/
+
+GitHub Pages serves the `gh-pages` branch, which holds only the contents of `site/`. To publish a change, commit it to `main`, then run:
+
+```bash
+git push origin main
+git subtree push --prefix site origin gh-pages
+```
+
+The page asks search engines not to list it while it is in review. Remove the `robots` line in `site/index.html` at launch.
+
+## Host it somewhere else
 
 Upload everything inside `site/` to any static host. `site/` is already built. Include the hidden file `.htaccess` on Apache or cPanel hosts; Netlify and Cloudflare Pages read `_headers`.
 
@@ -46,10 +59,3 @@ The Tamil name is vector artwork, so it looks the same on every device.
 | `site/` | The finished website |
 | `src/` | Source for `site/app.js` and `site/scene.js` |
 | `scripts/` | Build, preview and asset scripts |
-
-## Check before going live
-
-- Address: the signboard says PIN 641602, the IndiaMART listing says 641603
-- Phone: +91 79428 30951 comes from the IndiaMART listing and may be a forwarding number
-- Prices: taken from the listing; shirt boards show both ₹70 and ₹10 per piece
-- Permission from the owner to use the photos and text

@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 
 const d = JSON.parse(readFileSync('data/sri-saravanaa-paper-boards.json', 'utf8'));
-if (existsSync('site/images')) for (const f of readdirSync('site/images')) if (!f.startsWith('stage-')) rmSync('site/images/' + f); // stage-* comes from bake.mjs
+if (existsSync('site/images')) for (const f of readdirSync('site/images')) if (!/^(stage-|share)/.test(f)) rmSync('site/images/' + f); // stage-* comes from bake.mjs, share.jpg is the link preview
 mkdirSync('site/images', { recursive: true });
 
 const seen = new Map();
